@@ -1,7 +1,7 @@
 layout {
     default_tab_template {
         pane size=1 borderless=true {
-            plugin location="compact-bar"
+            plugin location="https://github.com/ishefi/zellaude/releases/latest/download/zellaude.wasm"
         }
         pane split_direction="vertical" {
             pane size="50%"

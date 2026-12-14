@@ -16,3 +16,6 @@ llm-wiki/.obsidian/plugins/*/main.js
 llm-wiki/.obsidian/plugins/*/manifest.json
 llm-wiki/.obsidian/plugins/*/styles.css
 llm-wiki/.obsidian/plugins/*/main.css
+
+# Claude Code settings differ per machine — not managed
+.claude/settings.json

@@ -26,7 +26,7 @@ term = xterm-256color
 
 # Background
 background-blur = 1
-background-opacity = 0.75
+background-opacity = 0.85
 desktop-notifications = true
 
 #shortcuts

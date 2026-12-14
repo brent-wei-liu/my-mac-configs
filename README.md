@@ -310,4 +310,5 @@ zellij 会在屏幕底部一直显示当前模式提示,新手不容易迷路。
 | `zoxide` | `cd` 替代,根据访问频率智能跳转 | `brew install zoxide` |
 | `tldr` | 命令速查(简化版 man) | `brew install tldr` |
 | `jq` | JSON 命令行处理器 | `brew install jq` |
+| `terminal-notifier` | 命令行发 macOS 通知(Claude Code hook 用) | `brew install terminal-notifier` |
 | `gh` | GitHub 官方 CLI | `brew install gh` |

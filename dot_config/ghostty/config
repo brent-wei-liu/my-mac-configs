@@ -18,6 +18,9 @@ window-padding-y = 8
 # Scrollback
 scrollback-limit = 100000
 
+# Smooth scrolling
+mouse-scroll-multiplier = precision:1.0,discrete:0.2
+
 # True color
 term = xterm-256color
 
